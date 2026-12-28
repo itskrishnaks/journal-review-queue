@@ -1,8 +1,8 @@
 """Scores the queue on the public journal review benchmark: eleven kinds of risk among honest work that looks like a risk.
 
-The benchmark is in https://github.com/krishnafitech/browser-lab-runner, folder benchmarks/journal_review.
+The benchmark is in the browser-lab-runner repository, folder benchmarks/journal_review.
 
-    git clone https://github.com/krishnafitech/browser-lab-runner ../browser-lab-runner
+    put a copy of browser-lab-runner in ../browser-lab-runner
     python bench/public_benchmark.py --lab ../browser-lab-runner            the 20 test files
     python bench/public_benchmark.py --lab ../browser-lab-runner --practice the 20 practice files
 

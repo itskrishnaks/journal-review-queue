@@ -38,7 +38,7 @@ Risk score = rule points + anomaly points + learned points. Weights and threshol
 
 ## Benchmark
 
-The [journal review benchmark](https://github.com/krishnafitech/browser-lab-runner/tree/main/benchmarks/journal_review) has about 1,030 journals in each file. 33 of them are risks of eleven kinds, and 88 are honest work that looks like a risk: weekend close work, round accruals, reversals, yearly payments, a new colleague. Somebody has time to read 50 journals. Average of 20 test files:
+The journal review benchmark has about 1,030 journals in each file. 33 of them are risks of eleven kinds, and 88 are honest work that looks like a risk: weekend close work, round accruals, reversals, yearly payments, a new colleague. Somebody has time to read 50 journals. Average of 20 test files:
 
 | Method | Risks found in the first 50 | Worst to best file |
 |---|---|---|
@@ -132,6 +132,6 @@ python -m pytest -q
 
 ## License
 
-Copyright (c) 2026 krishnafitech. All rights reserved.
+Copyright (c) 2026. All rights reserved.
 
 You may read this code and run it for your own learning and evaluation. You may not redistribute it, sell it or reuse it in other software without written permission. See [LICENSE](LICENSE).
